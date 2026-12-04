@@ -1,0 +1,182 @@
+Loading stock universes...
+✓ S&P 500: 502 stocks
+✓ NASDAQ 100: 101 stocks
+✓ Combined universe: 517 stocks (86 overlap)
+
+Market filter passed: SPY > SMA200 on 2026-12-03 (Close=739.18, SMA200=734.43)
+Scanned 100/517 tickers...
+Scanned 200/517 tickers...
+Scanned 300/517 tickers...
+Scanned 400/517 tickers...
+Scanned 500/517 tickers...
+Calculating relative strength scores...
+
+=== PULLBACK SIGNALS TODAY ===
+ rank ticker  relative_strength  last_date
+    1   VLTO          30.593670 2026-12-03
+    2    TYL          27.058565 2026-12-03
+    3    TSN          21.942490 2026-12-03
+    4   CCEP          20.073733 2026-12-03
+    5   ERIE          16.866138 2026-12-03
+    6    PSA          16.160904 2026-12-03
+    7     MO          14.584827 2026-12-03
+    8    KMB          13.711986 2026-12-03
+    9    MCD          13.506224 2026-12-03
+   10    LNT          12.289974 2026-12-03
+   11    COR          12.197696 2026-12-03
+   12   EVRG          10.941805 2026-12-03
+   13    PNW          10.826235 2026-12-03
+   14    HUM          10.201847 2026-12-03
+   15    TXT           8.104918 2026-12-03
+   16    PPL           6.933361 2026-12-03
+   17    KHC           6.807026 2026-12-03
+   18    ETR           6.622515 2026-12-03
+   19    BMY           1.488430 2026-12-03
+Market filter passed: SPY > SMA200 on 2026-12-03 (Close=739.18, SMA200=734.43)
+Scanned 100/517 tickers...
+Scanned 200/517 tickers...
+Scanned 300/517 tickers...
+Scanned 400/517 tickers...
+Scanned 500/517 tickers...
+Calculating relative strength scores...
+
+=== HIGH MOMENTUM SIGNALS (RS > 50): 0 ===
+Empty DataFrame
+Columns: [rank, ticker, relative_strength, last_date]
+Index: []
+Saved chart: data/charts/2026/12/2026-12-04/VLTO/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/TYL/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/TSN/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/CCEP/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/ERIE/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/PSA/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/MO/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/KMB/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/MCD/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/LNT/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/COR/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/EVRG/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/PNW/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/HUM/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/TXT/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/PPL/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/KHC/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/ETR/pullback_setup.png
+Saved chart: data/charts/2026/12/2026-12-04/BMY/pullback_setup.png
+
+Saved PDF gallery: data/charts/2026/12/2026-12-04/gallery_2026-12-04.pdf
+
+Saved signals with RS: data/charts/2026/12/2026-12-04/scan_results_2026-12-04.csv
+
+=== CHECKING EXITS FOR 92 OPEN SIGNALS ===
+  CAH: missing buy_price or last_date, skipping
+  ANET: missing buy_price or last_date, skipping
+  HPQ: missing buy_price or last_date, skipping
+  PHM: missing buy_price or last_date, skipping
+  VTRS: missing buy_price or last_date, skipping
+  HPE: missing buy_price or last_date, skipping
+  JNJ: missing buy_price or last_date, skipping
+  P: missing buy_price or last_date, skipping
+  PLTR: missing buy_price or last_date, skipping
+  SMCI: missing buy_price or last_date, skipping
+  MRNA: missing buy_price or last_date, skipping
+  MSTR: missing buy_price or last_date, skipping
+  ULTA: missing buy_price or last_date, skipping
+  PG: missing buy_price or last_date, skipping
+  MRK: missing buy_price or last_date, skipping
+  ALNY: missing buy_price or last_date, skipping
+  AMGN: missing buy_price or last_date, skipping
+  PG: missing buy_price or last_date, skipping
+  MSFT: missing buy_price or last_date, skipping
+  ULTA: missing buy_price or last_date, skipping
+  VRTX: missing buy_price or last_date, skipping
+  ABBV: missing buy_price or last_date, skipping
+  SPCX: missing buy_price or last_date, skipping
+  DELL: missing buy_price or last_date, skipping
+  BIIB: missing buy_price or last_date, skipping
+  NOW: missing buy_price or last_date, skipping
+  GDDY: missing buy_price or last_date, skipping
+  HUM: missing buy_price or last_date, skipping
+  GILD: missing buy_price or last_date, skipping
+  UHS: missing buy_price or last_date, skipping
+  ELV: missing buy_price or last_date, skipping
+  META: missing buy_price or last_date, skipping
+  NCLH: still open (1 days in trade)
+  CCL: still open (1 days in trade)
+  HLT: still open (1 days in trade)
+  HST: still open (1 days in trade)
+  TDG: still open (1 days in trade)
+  IQV: missing buy_price or last_date, skipping
+  VTRS: missing buy_price or last_date, skipping
+  BBY: missing buy_price or last_date, skipping
+  NXPI: missing buy_price or last_date, skipping
+  RVTY: missing buy_price or last_date, skipping
+  ZBRA: missing buy_price or last_date, skipping
+  TECH: missing buy_price or last_date, skipping
+  QCOM: missing buy_price or last_date, skipping
+  FTNT: missing buy_price or last_date, skipping
+  MSFT: missing buy_price or last_date, skipping
+  DDOG: missing buy_price or last_date, skipping
+  RCL: missing buy_price or last_date, skipping
+  ROK: missing buy_price or last_date, skipping
+  MCHP: missing buy_price or last_date, skipping
+  ILMN: missing buy_price or last_date, skipping
+  IEX: missing buy_price or last_date, skipping
+  DECK: missing buy_price or last_date, skipping
+  TEL: missing buy_price or last_date, skipping
+  A: missing buy_price or last_date, skipping
+  AEP: still open (1 days in trade)
+  HUM: missing buy_price or last_date, skipping
+  PCG: missing buy_price or last_date, skipping
+  HST: missing buy_price or last_date, skipping
+  WAB: missing buy_price or last_date, skipping
+  RVTY: missing buy_price or last_date, skipping
+  AAPL: missing buy_price or last_date, skipping
+  EMR: missing buy_price or last_date, skipping
+  HIG: missing buy_price or last_date, skipping
+  NDSN: missing buy_price or last_date, skipping
+  AIG: missing buy_price or last_date, skipping
+  VRSN: missing buy_price or last_date, skipping
+  CNC: missing buy_price or last_date, skipping
+  BSX: missing buy_price or last_date, skipping
+  ✓ CVNA: stop exit on 2026-12-03 | P&L: -2.00% | days: 1
+  CF: still open (1 days in trade)
+  VLTO: missing buy_price or last_date, skipping
+  TYL: missing buy_price or last_date, skipping
+  FDS: missing buy_price or last_date, skipping
+  TSN: missing buy_price or last_date, skipping
+  CCEP: missing buy_price or last_date, skipping
+  ERIE: missing buy_price or last_date, skipping
+  PSA: missing buy_price or last_date, skipping
+  MO: missing buy_price or last_date, skipping
+  KMB: missing buy_price or last_date, skipping
+  MCD: missing buy_price or last_date, skipping
+  LNT: missing buy_price or last_date, skipping
+  COR: missing buy_price or last_date, skipping
+  EVRG: missing buy_price or last_date, skipping
+  PNW: missing buy_price or last_date, skipping
+  HUM: missing buy_price or last_date, skipping
+  TXT: missing buy_price or last_date, skipping
+  PPL: missing buy_price or last_date, skipping
+  KHC: missing buy_price or last_date, skipping
+  ETR: missing buy_price or last_date, skipping
+  BMY: missing buy_price or last_date, skipping
+
+✓ Pushed 19 new pullback signals to Supabase
+
+============================================================
+PAPER TRADING — 52-WEEK HIGH MOMENTUM
+============================================================
+
+=== PAPER TRADING: CHECKING EXITS ===
+  conservative: no open trades
+  aggressive: no open trades
+
+=== PAPER TRADING: FILLING SLOTS ===
+  No signals today — nothing to fill
+
+============================================================
+PAPER TRADING COMPLETE
+============================================================
+
+✅ Alert sent to Discord
